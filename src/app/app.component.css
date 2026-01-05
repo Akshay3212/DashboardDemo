@@ -1,0 +1,17 @@
+
+.stat-card h2 {
+    font-weight: bold;
+}
+.table-header {
+    background-color: #f1c40f;
+}
+.filter-btn.active {
+    background-color: #f1c40f;
+    border-color: #f1c40f;
+}
+
+.tabs{
+    position:absolute;
+    top:300rem;
+    left:100rem;
+}

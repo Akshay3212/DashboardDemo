@@ -1,0 +1,20 @@
+{
+   "users" : [
+    { "id": 1000, "name": "Akshay", "city": "Pune" },
+    { "id": 225, "name": "Nalanda", "city": "Mumbai" },
+    { "id": 10, "name": "Akshay", "city": "Pune" },
+    { "id": 2, "name": "Rahul", "city": "Mumbai" },
+    { "id": 1, "name": "Akshay", "city": "Pune" },
+    { "id": 200, "name": "Rahul", "city": "Mumbai" },
+    { "id": 109, "name": "Akshay", "city": "Pune" },
+    { "id": 290, "name": "Rahul", "city": "Mumbai" },
+    { "id": 101, "name": "Akshay", "city": "Pune" },
+    { "id": 25,  "name": "Rahul",  "city": "Mumbai" },
+    { "id": 150, "name": "Akshay", "city": "Pune" },
+    { "id": 280, "name": "Rahul",  "city": "Mumbai" },
+    { "id": 160, "name": "Akshay", "city": "Pune" },
+    { "id": 29,  "name": "Rahul",  "city": "Mumbai" },
+    { "id": 11,  "name": "Akshay", "city": "Pune" },
+    { "id": 250, "name": "Rahul",  "city": "Mumbai" }
+  ]
+}
